@@ -1,6 +1,6 @@
-# Final 購物網站
+# Shopping Web 購物網站
 
-## Project Name: Final Shopping Web
+## Project Name: Shopping Web
 
 ---
 
@@ -38,3 +38,4 @@
 
 ## Author
 - 本專案僅供學術與教學用途
+
